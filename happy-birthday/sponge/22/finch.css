@@ -1,0 +1,26 @@
+html { min-height: 100%; margin-bottom: 1px; }
+body {margin:0px; background-color:#ffffff; font-family:helvetica,verdana,arial,sans-serif;}
+
+a {color:#000000; text-decoration:none;}
+a:hover {text-decoration:underline;}
+
+.em {color:#ABB400; font-weight:normal;}
+
+#shell {width:800px; background-color:#ffffff; border:1px solid #ffffff;}
+#shell td {font-size:.72em;}
+#shell td.ltcol{ font-size:.68em; background-color:#D6D6D6; padding:10px; border-top:1px solid #ffffff; width:148px;}
+
+#topics {width:652px; padding:9px; display:block;}
+.thread {width:652px; padding:9px; display:none;}
+
+.hdr {color:#E02C2F; font-weight:bold;}
+
+.navimg {border-left:1px solid #ffffff; border-bottom:1px solid #ffffff;}
+
+.trow {background-color:#c0272a; font-weight:bold; color:#ffffff;}
+.row {background-color:#e5f0f6; font-weight:bold; color:#000000;}
+.rowx {background-color:#ffffff; font-weight:bold; color:#000000;}
+.prow {background-color:#e5f0f6; color:#000000; vertical-align:top;}
+.prowx {background-color:#ffffff; color:#000000; vertical-align:top;}
+.prow td b {color:#fe0000;}
+.prowx td b {color:#fe0000;}
